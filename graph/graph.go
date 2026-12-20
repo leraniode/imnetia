@@ -82,9 +82,9 @@ type Edge struct {
 // A Flow is not safe for concurrent modification. Build the Flow before
 // handing it to the runtime. The runtime reads the Flow but never writes to it.
 type Flow struct {
-	nodes   map[string]*Node
-	edges   map[string][]Edge // from node ID → outgoing edges
-	entry   string            // entry node ID
+	nodes map[string]*Node
+	edges map[string][]Edge // from node ID → outgoing edges
+	entry string            // entry node ID
 }
 
 // NewFlow creates an empty Flow.

@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Format check
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "The following files are not gofmt'd:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Test (amd64)
+        run: go test ./... -race -count=1 -timeout=120s
+
+      - name: Test (386, 32-bit)
+        run: GOARCH=386 go test ./... -count=1 -timeout=120s
+
+  cross-build:
+    name: cross-build (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: armv6
+            env: GOARCH=arm GOARM=6
+          - name: mipsle-softfloat
+            env: GOARCH=mipsle GOMIPS=softfloat
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Build
+        run: env ${{ matrix.env }} go build ./...
+
+      - name: Vet (type-checks tests for the target)
+        run: env ${{ matrix.env }} go vet ./...
