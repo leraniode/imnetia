@@ -6,31 +6,164 @@
 
 # Imnetia
 
-> Deterministic intelligence framework for Go.
+[![CI](https://github.com/leraniode/imnetia/actions/workflows/ci.yml/badge.svg)](https://github.com/leraniode/imnetia/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/leraniode/imnetia.svg)](https://pkg.go.dev/github.com/leraniode/imnetia)
+[![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
-Built on [Centrix](https://pkg.go.dev/github.com/leraniode/x/centrix) — sparse signal mathematics.
+> Deterministic, traceable intelligence for small hardware, in Go.
 
-**Status: Experimental.** APIs and behaviours are subject to change until v1.0.
+Imnetia builds systems that answer within a bounded domain from authored
+knowledge: sparse concept vectors, prototype matching and explicit flows
+instead of a large model. The same input gives the same answer on every
+machine, every answer traces back to the knowledge that produced it, and
+when it does not know, it says so.
+
+Built on [Centrix](https://pkg.go.dev/github.com/leraniode/x/centrix), sparse
+signal mathematics.
+
+**Status: experimental, pre-v0.1.0.** There is no tagged release yet, and
+APIs will change.
 
 ---
 
-## Purpose
+## Install
 
-Imnetia gives you the primitives to build systems that can reason, decide, and learn — deterministically, on CPU, with every conclusion fully traceable.
+Requires Go 1.22 or later.
 
-It is not a statistical model. It is not a wrapper around an AI provider. It is a framework for building intelligence systems from authored knowledge and sparse vector mathematics.
+```sh
+go get github.com/leraniode/imnetia
+```
+
+## Quickstart
+
+The repository includes a small helper that answers questions about error
+handling in Go. Clone it and run its test cases:
+
+```sh
+git clone https://github.com/leraniode/imnetia
+cd imnetia
+go run ./examples/go_errors
+```
+
+Each case prints `PASS` or `FAIL`, then a summary. Ask it a question:
+
+```console
+$ go run ./examples/go_errors how do I recover from a panic
+Panic only for programmer errors. To stop a panic, call recover() inside a deferred function.
+  (go.errors.panic)
+
+$ go run ./examples/go_errors tell me about golang
+I don't know.
+```
+
+Everything in it is plain Go: concepts and aliases, knowledge units with their
+text, a two-node flow, and test cases in
+[`cases.jsonl`](./examples/go_errors/cases.jsonl). Start reading at
+[`examples/go_errors/main.go`](./examples/go_errors/main.go).
+
+### In your own code
+
+```go
+// Vocabulary: namespaced concepts, and the words people type for them.
+reg := registry.New()
+for _, c := range []string{"concept.error", "concept.wrap"} {
+	reg.ID(c)
+}
+_ = reg.AliasLastSegments("concept.error", "concept.wrap") // "error", "wrap"
+
+// Knowledge: a prototype over those concepts, with the text to answer.
+store := knowledge.New()
+_ = store.Load("go.errors", knowledge.Foundation, []knowledge.Entry{{
+	ID: "go.errors.wrap",
+	Prototype: core.NewPrototype(core.SparseVector{
+		reg.ID("concept.error"): 1, reg.ID("concept.wrap"): 1,
+	}, 0.9),
+	Surface: `Add context with fmt.Errorf("read config: %w", err).`,
+}})
+
+// A flow with one node that passes the signal on.
+pass := func(_ engine.Context, in core.Signal) (core.Signal, engine.NodeResult) {
+	return in, engine.NodeResult{}
+}
+flow := graph.NewFlow()
+node, _ := graph.NewNode("answer", engine.NodeHandler(pass))
+_ = flow.Add(node)
+_ = flow.Entry("answer")
+
+// Run a question, then decode the final signal into a response.
+ctx := engine.NewContext(store, reg)
+ctx.Set("query", "how do I wrap an error")
+sig, _ := engine.New(store, reg).Run(flow, ctx)
+
+resp, _ := decode.Assemble(sig, store, "go.errors", decode.DefaultThreshold, 0.47)
+fmt.Println(resp.Result.Match) // go.errors.wrap
+fmt.Println(resp.Fragments[0]) // Add context with fmt.Errorf("read config: %w", err).
+```
+
+Imports: `github.com/leraniode/imnetia/{decode,engine,graph,knowledge}` and
+`github.com/leraniode/x/centrix/{core,registry}`. Errors are ignored here for
+brevity; check them in real code.
+
+## How it works
+
+1. **Encode.** Text is tokenised and resolved through the registry (concept
+   names, aliases, simple suffix stripping) into a sparse vector. Unknown words
+   are dropped.
+2. **Run a flow.** Nodes run in order; each handler transforms the signal and
+   can choose the next node, otherwise the highest-weight edge is followed.
+3. **Decode.** The final signal is matched against the prototypes of a domain
+   (cosine × weight). The best match and the surface text of every prototype
+   above a threshold make the response. Low confidence or no match is
+   reported, so the caller can answer "I don't know".
+4. **Evaluate.** [`eval`](./eval) scores a system against cases: each expects a
+   match, fragments, a route, or "I don't know". The same scorer is meant for
+   verification, learning and CI.
 
 ## Structure
 
 ```
-imnetia/
-  graph/      — Node, Edge, Flow (structure)
-  knowledge/  — KnowledgeStore (Prototype shelf)
-  runtime/    — execution engine (internal)
-  learning/   — delta rule, weight updates, snapshots
-  decode/     — Signal interpretation and output
-  model/      — model artifact packaging
+engine/      public entry point: Engine.Run, Context, NodeHandler
+graph/       Node, Edge, Flow
+encoding/    text → sparse vector through the registry
+knowledge/   the prototype store, by domain
+decode/      classify, gate and assemble a response from the final signal
+eval/        evaluation harness: cases, the scorer, reports
+learning/    delta-rule updates of edge and prototype weights
+session/     in-memory conversational continuity
+model/       saving a flow, knowledge and learned state
+types/       types shared by engine and the internal runtime
+internal/    the executor (not public API)
+examples/    go_errors, the runnable example
 ```
+
+## Honest limits
+
+Imnetia is early. Today it cannot:
+
+- **Understand negation or question words.** "not", "no", "how", "what" and
+  "why" are stop words, so "how do I not wrap an error" reads as "wrap error".
+- **Write sentences.** A response is stored fragments, best first; there is no
+  grammar or generation.
+- **Route between flows.** One flow runs per call; routing and calling other
+  flows are designed but not built.
+- **Learn new words.** The vocabulary is fixed when you build the registry;
+  unknown words are ignored.
+- **Use confidence on its own.** The encoder starts every signal at confidence
+  1, so unless your handlers change it, the confidence gate never triggers and
+  only the match score decides whether to answer.
+- **Stem every inflection.** Doubled consonants are not undone ("wrapped"
+  does not reach "wrap"); add such forms as aliases.
+- **Survive a panicking handler.** Handlers run without `recover`, so a panic
+  in one ends the program.
+
+The `model`, `learning` and `session` formats will be replaced by a sealed
+ingence file and a separate learned overlay.
+
+## Documentation
+
+- API reference: [pkg.go.dev/github.com/leraniode/imnetia](https://pkg.go.dev/github.com/leraniode/imnetia)
+- Centrix, the mathematics underneath: [pkg.go.dev/github.com/leraniode/x/centrix](https://pkg.go.dev/github.com/leraniode/x/centrix)
+- The example: [`examples/go_errors`](./examples/go_errors)
 
 ## License
 
