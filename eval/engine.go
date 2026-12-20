@@ -10,7 +10,8 @@ import (
 // with the input as the "query", then decode.Assemble over Domain.
 //
 // The outcome abstains when the final confidence is below
-// ConfidenceThreshold or no prototype in Domain matches. Fragments are the
+// ConfidenceThreshold, no prototype in Domain matches, or the best match
+// scores below MatchThreshold. Fragments are the
 // IDs of entries whose score reaches ScoreThreshold. Route is always Route:
 // there is one flow until routing exists (D5).
 type EngineSubject struct {
@@ -23,6 +24,9 @@ type EngineSubject struct {
 
 	// ConfidenceThreshold gates certainty; zero means decode.DefaultThreshold.
 	ConfidenceThreshold float64
+	// MatchThreshold is the least score (cosine × weight) the best match
+	// needs; below it the outcome abstains. Zero accepts any positive match.
+	MatchThreshold float64
 	// ScoreThreshold is the least score (cosine × weight) for a fragment.
 	ScoreThreshold float64
 }
@@ -49,6 +53,7 @@ func (s EngineSubject) Answer(input string) (Outcome, error) {
 		Match:     resp.Result.Match,
 		Fragments: resp.IDs,
 		Route:     s.Route,
-		Unknown:   !resp.Result.Certain || resp.Result.Match == "",
+		Unknown: !resp.Result.Certain || resp.Result.Match == "" ||
+			resp.Result.Score < s.MatchThreshold,
 	}, nil
 }
