@@ -222,6 +222,10 @@ type AssembledResponse struct {
 	// Join them with a separator to produce the final response.
 	Fragments []string
 
+	// IDs are the Entry IDs the Fragments came from.
+	// Parallel to Fragments — IDs[i] is the source of Fragments[i].
+	IDs []string
+
 	// Scores are the combined similarity scores for each Fragment.
 	// Parallel to Fragments — Scores[i] is the score for Fragments[i].
 	Scores []float64
@@ -294,14 +298,17 @@ func Assemble(
 	})
 
 	texts := make([]string, len(fragments))
+	ids := make([]string, len(fragments))
 	scores := make([]float64, len(fragments))
 	for i, f := range fragments {
 		texts[i] = f.text
+		ids[i] = f.id
 		scores[i] = f.score
 	}
 
 	return AssembledResponse{
 		Fragments: texts,
+		IDs:       ids,
 		Scores:    scores,
 		Result:    result,
 	}, nil
