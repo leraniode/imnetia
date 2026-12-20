@@ -1,0 +1,18 @@
+{"name":"handle-errors","input":"How do I handle errors in Go?","expect":{"match":"go.errors.check","route":"main"},"split":"verify"}
+{"name":"check-err","input":"what is the right way to check an err","expect":{"match":"go.errors.check"},"split":"verify"}
+{"name":"wrap","input":"how do I wrap an error","expect":{"match":"go.errors.wrap","contains":["go.errors.wrap"]},"split":"verify"}
+{"name":"add-context","input":"add context to an error in golang","expect":{"match":"go.errors.wrap"},"split":"verify"}
+{"name":"compare-sentinel","input":"how do I compare an error to a sentinel error","expect":{"match":"go.errors.is"},"split":"verify"}
+{"name":"extract-type","input":"extract a custom error type from a wrapped error","expect":{"match":"go.errors.as"},"split":"verify"}
+{"name":"declare-sentinel","input":"declare a sentinel error","expect":{"match":"go.errors.sentinel"},"split":"verify"}
+{"name":"define-custom","input":"define my own error type","expect":{"match":"go.errors.custom"},"split":"verify"}
+{"name":"recover-panic","input":"how do I recover from a panic","expect":{"match":"go.errors.panic"},"split":"verify"}
+{"name":"close-error","input":"should I check the error from a deferred close","expect":{"match":"go.errors.close"},"split":"verify"}
+{"name":"join","input":"combine multiple errors into one","expect":{"match":"go.errors.join"},"split":"verify"}
+{"name":"nil-interface","input":"why is my nil error interface not nil","expect":{"match":"go.errors.nil"},"split":"verify"}
+{"name":"ignore","input":"is it ok to ignore an error with underscore","expect":{"match":"go.errors.ignore"},"split":"verify"}
+{"name":"log-or-return","input":"should I log errors","expect":{"match":"go.errors.log"},"split":"verify"}
+{"name":"wrap-and-compare","input":"wrap errors and compare them with a sentinel","expect":{"contains":["go.errors.wrap","go.errors.is"]},"split":"verify"}
+{"name":"only-the-language","input":"tell me about golang","expect":{"unknown":true,"route":"main"},"split":"verify"}
+{"name":"off-topic","input":"what's the weather like today","expect":{"unknown":true},"split":"verify"}
+{"name":"empty-words","input":"how do I do it","expect":{"unknown":true},"split":"verify"}
