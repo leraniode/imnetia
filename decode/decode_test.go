@@ -292,3 +292,27 @@ func TestAssembleCarriesResult(t *testing.T) {
 		t.Fatal("expected non-zero confidence in Result")
 	}
 }
+
+func TestAssembleIDsParallelFragments(t *testing.T) {
+	ks := makeStoreWithSurface()
+	sig := core.NewSignalFromVector(core.SparseVector{1: 0.9, 2: 0.8, 3: 0.9}, 0.85)
+
+	resp, err := Assemble(sig, ks, "python", DefaultThreshold, 0.1)
+	if err != nil {
+		t.Fatalf("Assemble: %v", err)
+	}
+	if len(resp.IDs) != len(resp.Fragments) || len(resp.IDs) != len(resp.Scores) {
+		t.Fatalf("IDs %d, Fragments %d, Scores %d: want equal lengths",
+			len(resp.IDs), len(resp.Fragments), len(resp.Scores))
+	}
+	for i, id := range resp.IDs {
+		e, err := ks.Get("python", id)
+		if err != nil {
+			t.Fatalf("IDs[%d] = %q: %v", i, id, err)
+		}
+		if e.Surface != resp.Fragments[i] {
+			t.Fatalf("IDs[%d] = %q has surface %q, but Fragments[%d] = %q",
+				i, id, e.Surface, i, resp.Fragments[i])
+		}
+	}
+}
