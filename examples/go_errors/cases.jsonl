@@ -16,3 +16,11 @@
 {"name":"only-the-language","input":"tell me about golang","expect":{"unknown":true,"route":"main"},"split":"verify"}
 {"name":"off-topic","input":"what's the weather like today","expect":{"unknown":true},"split":"verify"}
 {"name":"empty-words","input":"how do I do it","expect":{"unknown":true},"split":"verify"}
+{"name":"print-struct","input":"how do I print a struct","expect":{"unknown":true},"split":"verify"}
+{"name":"compare-strings","input":"how do I compare two strings","expect":{"unknown":true},"split":"verify"}
+{"name":"create-file","input":"how do I create a new file","expect":{"unknown":true},"split":"verify"}
+{"name":"nil-meaning","input":"what does nil mean","expect":{"unknown":true},"split":"verify"}
+{"name":"close-channel","input":"how do I close a channel","expect":{"unknown":true},"split":"verify"}
+{"name":"define-interface","input":"how do I define an interface","expect":{"unknown":true},"split":"verify"}
+{"name":"what-is-a-type","input":"what is a type","expect":{"unknown":true},"split":"verify"}
+{"name":"check-inputs","input":"should I check my inputs","expect":{"unknown":true},"split":"verify"}

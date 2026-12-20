@@ -133,3 +133,24 @@ func TestEngineSubjectAbstainsBelowConfidenceThreshold(t *testing.T) {
 		t.Fatalf("outcome %+v: want abstained with best match go.errors.check", o)
 	}
 }
+
+func TestEngineSubjectAbstainsBelowMatchThreshold(t *testing.T) {
+	s := goErrors(t)
+	// "how do I handle errors in go" matches go.errors.check with a score
+	// well below 1; a threshold above that score must make it abstain.
+	o, err := s.Answer("how do I handle errors in go")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if o.Unknown {
+		t.Fatalf("without a match threshold the answer must not abstain: %+v", o)
+	}
+	s.MatchThreshold = 0.95
+	o, err = s.Answer("how do I handle errors in go")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !o.Unknown || o.Match != "go.errors.check" {
+		t.Fatalf("outcome %+v: want abstained with best match go.errors.check", o)
+	}
+}

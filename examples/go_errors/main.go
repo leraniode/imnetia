@@ -32,10 +32,27 @@ import (
 //go:embed cases.jsonl
 var casesJSONL string
 
-// Thresholds. Placeholders until they are calibrated on these cases (I8).
+// Thresholds, calibrated on cases.jsonl (I8). All scores are cosine ×
+// prototype weight (0.9 here). calibrate_test.go recomputes the gaps below
+// on every test run and fails if a value leaves its gap.
 const (
+	// confidenceThreshold is not calibrated: confidence is 1 for every input
+	// with a known word and 0 otherwise (nothing in the flow changes it), so
+	// any value in (0, 1] gives the same results. It stays at the default.
 	confidenceThreshold = decode.DefaultThreshold
-	scoreThreshold      = 0.4
+
+	// matchThreshold separates questions this system knows from questions
+	// that only share a word with it ("how do I compare two strings").
+	// Measured: questions with an answer score 0.730 or more; questions
+	// without one score 0.520 or less. 0.625 is the midpoint.
+	matchThreshold = 0.625
+
+	// scoreThreshold keeps fragments that share at least two concepts with
+	// the question and drops those that share only one, usually "error".
+	// Measured: one shared concept scores 0.450 or less; two shared concepts
+	// score 0.490 or more, and the fragments the cases ask for 0.600 or more.
+	// 0.470 is the midpoint of 0.450 and 0.490.
+	scoreThreshold = 0.470
 )
 
 func main() {
@@ -106,6 +123,7 @@ func newSubject() (eval.EngineSubject, error) {
 		Domain:              domain,
 		Route:               "main",
 		ConfidenceThreshold: confidenceThreshold,
+		MatchThreshold:      matchThreshold,
 		ScoreThreshold:      scoreThreshold,
 	}, nil
 }
