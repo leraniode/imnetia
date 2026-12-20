@@ -1,0 +1,166 @@
+// Command go_errors is a small Imnetia system that answers questions about
+// error handling in Go, and the example the evaluation harness runs in CI.
+//
+// Run its cases:
+//
+//	go run ./examples/go_errors
+//
+// Ask it something:
+//
+//	go run ./examples/go_errors how do I wrap an error
+//
+// Everything is built in Go code: concepts and aliases, knowledge units with
+// their text (knowledge.go), and a two-node flow (this file). The cases in
+// cases.jsonl are scored by imnetia/eval.
+package main
+
+import (
+	_ "embed"
+	"fmt"
+	"io"
+	"os"
+	"strings"
+
+	"github.com/leraniode/imnetia/decode"
+	"github.com/leraniode/imnetia/engine"
+	"github.com/leraniode/imnetia/eval"
+	"github.com/leraniode/imnetia/graph"
+	"github.com/leraniode/imnetia/types"
+	"github.com/leraniode/x/centrix/core"
+)
+
+//go:embed cases.jsonl
+var casesJSONL string
+
+// Thresholds. Placeholders until they are calibrated on these cases (I8).
+const (
+	confidenceThreshold = decode.DefaultThreshold
+	scoreThreshold      = 0.4
+)
+
+func main() {
+	if err := run(os.Args[1:], os.Stdout); err != nil {
+		fmt.Fprintln(os.Stderr, "go_errors:", err)
+		os.Exit(1)
+	}
+}
+
+func run(args []string, out io.Writer) error {
+	subject, err := newSubject()
+	if err != nil {
+		return err
+	}
+	if len(args) > 0 {
+		return answer(subject, strings.Join(args, " "), out)
+	}
+
+	cases, err := eval.LoadJSONL(strings.NewReader(casesJSONL))
+	if err != nil {
+		return err
+	}
+	rep := eval.Run(subject, eval.Filter(cases, eval.Verify))
+	if err := rep.WriteText(out); err != nil {
+		return err
+	}
+	if !rep.AllPassed() {
+		return fmt.Errorf("%d of %d cases failed", len(rep.Failed()), len(rep.Results))
+	}
+	return nil
+}
+
+// answer prints the response to one question, best fragment first.
+func answer(s eval.EngineSubject, question string, out io.Writer) error {
+	o, err := s.Answer(question)
+	if err != nil {
+		return err
+	}
+	if o.Unknown {
+		_, err := fmt.Fprintln(out, "I don't know.")
+		return err
+	}
+	for _, id := range o.Fragments {
+		e, err := s.Engine.Store().Get(domain, id)
+		if err != nil {
+			return err
+		}
+		if _, err := fmt.Fprintf(out, "%s\n  (%s)\n", e.Surface, id); err != nil {
+			return err
+		}
+	}
+	return nil
+}
+
+func newSubject() (eval.EngineSubject, error) {
+	reg, store, err := build()
+	if err != nil {
+		return eval.EngineSubject{}, err
+	}
+	langIdx, _ := reg.Resolve(langGo)
+	flow, err := newFlow(langIdx)
+	if err != nil {
+		return eval.EngineSubject{}, err
+	}
+	return eval.EngineSubject{
+		Engine:              engine.New(store, reg),
+		Flow:                flow,
+		Domain:              domain,
+		Route:               "main",
+		ConfidenceThreshold: confidenceThreshold,
+		ScoreThreshold:      scoreThreshold,
+	}, nil
+}
+
+// newFlow builds understand → answer.
+//
+// understand removes the language concept. Every unit is about Go, so "go"
+// in a question says nothing about the topic; left in, it would only lower
+// every score, and "how do I wrap an error in go" would get a different
+// answer from "how do I wrap an error". A question that names nothing but
+// Go becomes empty, and decode abstains.
+// answer passes the signal on; decode picks the match and the fragments.
+func newFlow(langIdx core.FeatureIndex) (*graph.Flow, error) {
+	understand := func(_ types.Context, in core.Signal) (core.Signal, types.NodeResult) {
+		if _, ok := in.Vector[langIdx]; !ok {
+			return in, types.NodeResult{}
+		}
+		out := core.NewSignalFromVector(core.SparseVector{}, in.Confidence)
+		for idx, w := range in.Vector {
+			if idx != langIdx {
+				out.Vector[idx] = w
+			}
+		}
+		out.Trace = in.Trace
+		out.Trace.Add(core.Step{
+			Node:             "understand",
+			Action:           core.Filtered,
+			Value:            "removed " + langGo,
+			ConfidenceBefore: in.Confidence,
+			ConfidenceAfter:  in.Confidence,
+		})
+		return out, types.NodeResult{}
+	}
+	pass := func(_ types.Context, in core.Signal) (core.Signal, types.NodeResult) {
+		return in, types.NodeResult{}
+	}
+
+	f := graph.NewFlow()
+	for _, n := range []struct {
+		id string
+		h  types.NodeHandler
+	}{{"understand", understand}, {"answer", pass}} {
+		node, err := graph.NewNode(n.id, n.h)
+		if err != nil {
+			return nil, err
+		}
+		if err := f.Add(node); err != nil {
+			return nil, err
+		}
+	}
+	if err := f.Link("understand", "answer", 1, 1); err != nil {
+		return nil, err
+	}
+	if err := f.Entry("understand"); err != nil {
+		return nil, err
+	}
+	return f, nil
+}

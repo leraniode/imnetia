@@ -38,6 +38,9 @@ jobs:
       - name: Test (386, 32-bit)
         run: GOARCH=386 go test ./... -count=1 -timeout=120s
 
+      - name: Example (go_errors cases)
+        run: go run ./examples/go_errors
+
   cross-build:
     name: cross-build (${{ matrix.name }})
     runs-on: ubuntu-latest
