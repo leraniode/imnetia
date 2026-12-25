@@ -1,7 +1,5 @@
-<p align="left">
-    <a href="https://github.com/leraniode/imnetia">
-        <img src="./assets/imnetia-lockup.svg" alt="Imnetia" width="420" />
-    </a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/leraniode/metabox/main/products/imnetia/png/imnetia-readme-header-3200x800.png" width="800" alt="Leraniode Imnetia">
 </p>
 
 # Imnetia
