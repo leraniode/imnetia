@@ -43,8 +43,11 @@ const (
 
 	// matchThreshold separates questions this system knows from questions
 	// that only share a word with it ("how do I compare two strings").
-	// Measured: questions with an answer score 0.730 or more; questions
-	// without one score 0.520 or less. 0.625 is the midpoint.
+	// Measured on cases.jsonl only: questions with an answer score 0.730 or
+	// more; questions without one score 0.520 or less. 0.625 is the midpoint.
+	// Outside those cases the gap does not hold: a question whose only known
+	// word is "error" scores 0.9/√2 ≈ 0.636 against every two-concept unit,
+	// just above the threshold. maxFragments catches that case.
 	matchThreshold = 0.625
 
 	// scoreThreshold keeps fragments that share at least two concepts with
@@ -53,6 +56,15 @@ const (
 	// score 0.490 or more, and the fragments the cases ask for 0.600 or more.
 	// 0.470 is the midpoint of 0.450 and 0.490.
 	scoreThreshold = 0.470
+
+	// maxFragments makes the system abstain when more than this many
+	// fragments come back. Many fragments tying at the top means the question
+	// shared one common concept with all of them and the match is a guess.
+	// Fixed before measuring, then measured once on testdata: on the 167
+	// out-of-scope GitHub titles, refusals went from 83 to 141; on the
+	// 116-question dev set, right answers went from 40/71 to 36/71 and
+	// refusals from 22/45 to 29/45. No shipped case returns more than 2.
+	maxFragments = 4
 )
 
 func main() {
@@ -125,6 +137,7 @@ func newSubject() (eval.EngineSubject, error) {
 		ConfidenceThreshold: confidenceThreshold,
 		MatchThreshold:      matchThreshold,
 		ScoreThreshold:      scoreThreshold,
+		MaxFragments:        maxFragments,
 	}, nil
 }
 
