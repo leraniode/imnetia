@@ -1,7 +1,5 @@
-<p align="left">
-    <a href="https://github.com/leraniode/imnetia">
-        <img src="https://raw.githubusercontent.com/leraniode/.github/main/images/imnetia.svg" />
-    </a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/leraniode/metabox/main/products/imnetia/png/imnetia-readme-header-3200x800.png" width="800" alt="Leraniode Imnetia">
 </p>
 
 # Imnetia
@@ -172,10 +170,3 @@ MIT — Leraniode
 ---
 
 Part of [Leraniode](https://github.com/leraniode).
-
-<p align="center">
-    <br/>
-    <a href="https://github.com/leraniode">
-        <img src="https://raw.githubusercontent.com/leraniode/.github/main/assets/footer.svg" width="1024" />
-    </a>
-</p>
