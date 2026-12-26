@@ -4,9 +4,12 @@
 
 # Imnetia
 
+[![written in Go](https://raw.githubusercontent.com/leraniode/metabox/main/badges/go.svg)](./go.mod)
+[![license MIT](https://raw.githubusercontent.com/leraniode/metabox/main/badges/license-mit.svg)](./LICENSE)
+[![read the honest limits](https://raw.githubusercontent.com/leraniode/metabox/main/badges/honest-limits.svg)](#honest-limits)
+
 [![CI](https://github.com/leraniode/imnetia/actions/workflows/ci.yml/badge.svg)](https://github.com/leraniode/imnetia/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/leraniode/imnetia.svg)](https://pkg.go.dev/github.com/leraniode/imnetia)
-[![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 > Deterministic, traceable intelligence for small hardware, in Go.
 
@@ -169,4 +172,4 @@ MIT — Leraniode
 
 ---
 
-Part of [Leraniode](https://github.com/leraniode).
+[![part of leraniode](https://raw.githubusercontent.com/leraniode/metabox/main/badges/part-of-leraniode.svg)](https://github.com/leraniode)
