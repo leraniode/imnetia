@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leraniode/metabox/main/products/imnetia/png/imnetia-readme-header-3200x800.png" width="800" alt="Leraniode Imnetia">
+  <img src="https://raw.githubusercontent.com/leraniode/metabox/main/imnetia/png/imnetia-readme-header-3200x800.png" width="800" alt="Leraniode Imnetia">
 </p>
 
 # Imnetia
