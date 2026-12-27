@@ -154,3 +154,28 @@ func TestEngineSubjectAbstainsBelowMatchThreshold(t *testing.T) {
 		t.Fatalf("outcome %+v: want abstained with best match go.errors.check", o)
 	}
 }
+
+func TestEngineSubjectAbstainsAboveMaxFragments(t *testing.T) {
+	s := goErrors(t)
+	s.ScoreThreshold = 0 // every positive-scoring entry is a fragment
+	o, err := s.Answer("how do I handle errors in go")
+	if err != nil {
+		t.Fatal(err)
+	}
+	n := len(o.Fragments)
+	if o.Unknown || n < 2 {
+		t.Fatalf("setup: want an answer with at least 2 fragments, got %+v", o)
+	}
+	s.MaxFragments = n
+	if o, _ = s.Answer("how do I handle errors in go"); o.Unknown {
+		t.Fatalf("exactly MaxFragments fragments must still answer: %+v", o)
+	}
+	s.MaxFragments = n - 1
+	o, err = s.Answer("how do I handle errors in go")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !o.Unknown || o.Match != "go.errors.check" || len(o.Fragments) != n {
+		t.Fatalf("outcome %+v: want abstained, keeping match and %d fragments for tracing", o, n)
+	}
+}

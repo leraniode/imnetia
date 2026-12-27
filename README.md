@@ -16,8 +16,8 @@
 Imnetia builds systems that answer within a bounded domain from authored
 knowledge: sparse concept vectors, prototype matching and explicit flows
 instead of a large model. The same input gives the same answer on every
-machine, every answer traces back to the knowledge that produced it, and
-when it does not know, it says so.
+machine, and every answer names the knowledge that produced it, so you can
+see why it answered.
 
 Built on [Centrix](https://pkg.go.dev/github.com/leraniode/x/centrix), sparse
 signal mathematics.
@@ -141,6 +141,12 @@ examples/    go_errors, the runnable example
 
 Imnetia is early. Today it cannot:
 
+- **Reliably tell when it doesn't know.** It can say "I don't know", but it
+  matches words, not meaning. Measured on the example with questions it never
+  saw (`examples/go_errors/testdata`): it refuses 141 of 167 real
+  out-of-scope GitHub issue titles, and on 116 questions written after
+  reading the code it answers 36 of 71 right and refuses 29 of 45. A known
+  word used in another sense ("recover from the flu") still gets an answer.
 - **Understand negation or question words.** "not", "no", "how", "what" and
   "why" are stop words, so "how do I not wrap an error" reads as "wrap error".
 - **Write sentences.** A response is stored fragments, best first; there is no
