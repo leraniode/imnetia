@@ -1,0 +1,116 @@
+{"name": "q001", "input": "what should I do when a function gives me back an err", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q002", "input": "do I really have to write if err != nil everywhere", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q003", "input": "best practice for dealing with errors", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q004", "input": "my function can fail, how do I tell the caller", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q005", "input": "how do I add more detail to an error before returning it", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q006", "input": "what does %w do", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q007", "input": "how can I keep the original error but add a message", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q008", "input": "fmt.Errorf vs errors.New when passing an error up", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q009", "input": "how do I tell if an error is os.ErrNotExist", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q010", "input": "why does err == io.EOF stop working after wrapping", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q011", "input": "check whether an error is a specific one", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q012", "input": "when do I use errors.Is", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q013", "input": "how do I get the fields out of a custom error", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q014", "input": "when do I use errors.As", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q015", "input": "access the status code inside my error struct", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q016", "input": "convert an error back to its concrete type", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q017", "input": "how do I make a reusable not found error", "expect": {"match": "go.errors.sentinel"}, "split": "heldout"}
+{"name": "q018", "input": "where should I put my package level errors", "expect": {"match": "go.errors.sentinel"}, "split": "heldout"}
+{"name": "q019", "input": "how do I create a sentinel error", "expect": {"match": "go.errors.sentinel"}, "split": "heldout"}
+{"name": "q020", "input": "how do I make my own error", "expect": {"match": "go.errors.custom"}, "split": "heldout"}
+{"name": "q021", "input": "how do I attach a status code to an error", "expect": {"match": "go.errors.custom"}, "split": "heldout"}
+{"name": "q022", "input": "implement the error interface on a struct", "expect": {"match": "go.errors.custom"}, "split": "heldout"}
+{"name": "q023", "input": "my program crashed, how do I stop that", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q024", "input": "when is it ok to panic", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q025", "input": "how do I keep my server alive if a handler panics", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q026", "input": "is there try catch in go", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q027", "input": "do I need to look at what file.Close returns", "expect": {"match": "go.errors.close"}, "split": "heldout"}
+{"name": "q028", "input": "defer f.Close() swallows the error", "expect": {"match": "go.errors.close"}, "split": "heldout"}
+{"name": "q029", "input": "lost data when closing a file", "expect": {"match": "go.errors.close"}, "split": "heldout"}
+{"name": "q030", "input": "return more than one error from a function", "expect": {"match": "go.errors.join"}, "split": "heldout"}
+{"name": "q031", "input": "collect all validation errors and return them together", "expect": {"match": "go.errors.join"}, "split": "heldout"}
+{"name": "q032", "input": "how do I merge two errors", "expect": {"match": "go.errors.join"}, "split": "heldout"}
+{"name": "q033", "input": "err != nil is true but I returned nil", "expect": {"match": "go.errors.nil"}, "split": "heldout"}
+{"name": "q034", "input": "function returns a nil pointer but the error is not nil", "expect": {"match": "go.errors.nil"}, "split": "heldout"}
+{"name": "q035", "input": "typed nil problem with errors", "expect": {"match": "go.errors.nil"}, "split": "heldout"}
+{"name": "q036", "input": "can I just throw the error away", "expect": {"match": "go.errors.ignore"}, "split": "heldout"}
+{"name": "q037", "input": "is _ = doThing() bad", "expect": {"match": "go.errors.ignore"}, "split": "heldout"}
+{"name": "q038", "input": "what happens if I never look at the error", "expect": {"match": "go.errors.ignore"}, "split": "heldout"}
+{"name": "q039", "input": "my logs show the same error three times", "expect": {"match": "go.errors.log"}, "split": "heldout"}
+{"name": "q040", "input": "should I print the error or pass it up", "expect": {"match": "go.errors.log"}, "split": "heldout"}
+{"name": "q041", "input": "log and return an error, good idea?", "expect": {"match": "go.errors.log"}, "split": "heldout"}
+{"name": "q042", "input": "how do I start a goroutine", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q043", "input": "how do I read a file line by line", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q044", "input": "what is the difference between a slice and an array", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q045", "input": "how do I check if a map has a key", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q046", "input": "how do I create a custom struct type", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q047", "input": "how do I compare two structs", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q048", "input": "how do I join strings", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q049", "input": "how do I close a channel safely", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q050", "input": "how do I log to a file", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q051", "input": "how do I define a new interface type", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q052", "input": "how do I skip a test", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q053", "input": "how do I print the type of a variable", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q054", "input": "how do I extract a zip file", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q055", "input": "how do I check for nil in an interface", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q056", "input": "how do I recover a deleted git branch", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q057", "input": "how do I catch a bus to Lagos", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q058", "input": "how do I deal with a panic attack", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q059", "input": "how do I recover from the flu", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q060", "input": "404 error on my website", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q061", "input": "my printer shows a paper jam error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q062", "input": "how do I report a spelling error in a book", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q063", "input": "the failure of the Roman empire", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q064", "input": "python exception handling with try except", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q065", "input": "how do I ignore my alarm", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q066", "input": "what is the best laptop for programming", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q067", "input": "what is the normal way to handle a returned error", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q068", "input": "do I have to check every single error", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q069", "input": "where should errors be checked", "expect": {"match": "go.errors.check"}, "split": "heldout"}
+{"name": "q070", "input": "how do I give an error more context", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q071", "input": "should I wrap this error or just return it", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q072", "input": "add the file name to the error message", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "q073", "input": "see if an error matches a known one", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q074", "input": "compare wrapped errors", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q075", "input": "test for a sentinel error after it was wrapped", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "q076", "input": "pull my error type out of the chain", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q077", "input": "unwrap to a struct error", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q078", "input": "inspect a typed error", "expect": {"match": "go.errors.as"}, "split": "heldout"}
+{"name": "q079", "input": "define an error variable other packages can use", "expect": {"match": "go.errors.sentinel"}, "split": "heldout"}
+{"name": "q080", "input": "new sentinel for not found", "expect": {"match": "go.errors.sentinel"}, "split": "heldout"}
+{"name": "q081", "input": "write a struct that is an error", "expect": {"match": "go.errors.custom"}, "split": "heldout"}
+{"name": "q082", "input": "create an error type with extra data", "expect": {"match": "go.errors.custom"}, "split": "heldout"}
+{"name": "q083", "input": "how do I survive a panic in a goroutine", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q084", "input": "what does recover do", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q085", "input": "should a library panic", "expect": {"match": "go.errors.panic"}, "split": "heldout"}
+{"name": "q086", "input": "is it safe to ignore the error from a deferred close", "expect": {"match": "go.errors.close"}, "split": "heldout"}
+{"name": "q087", "input": "error on file close after writing", "expect": {"match": "go.errors.close"}, "split": "heldout"}
+{"name": "q088", "input": "report several errors at once", "expect": {"match": "go.errors.join"}, "split": "heldout"}
+{"name": "q089", "input": "combine two errors", "expect": {"match": "go.errors.join"}, "split": "heldout"}
+{"name": "q090", "input": "why is my error not equal to nil", "expect": {"match": "go.errors.nil"}, "split": "heldout"}
+{"name": "q091", "input": "interface holding a nil error pointer", "expect": {"match": "go.errors.nil"}, "split": "heldout"}
+{"name": "q092", "input": "is it bad to discard an error", "expect": {"match": "go.errors.ignore"}, "split": "heldout"}
+{"name": "q093", "input": "blank identifier for errors", "expect": {"match": "go.errors.ignore"}, "split": "heldout"}
+{"name": "q094", "input": "who should log the error, me or the caller", "expect": {"match": "go.errors.log"}, "split": "heldout"}
+{"name": "q095", "input": "error gets logged twice", "expect": {"match": "go.errors.log"}, "split": "heldout"}
+{"name": "q096", "input": "logging errors in every layer", "expect": {"match": "go.errors.log"}, "split": "heldout"}
+{"name": "q097", "input": "how do I sort a slice", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q098", "input": "how do I match a regular expression", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q099", "input": "how do I combine two maps", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q100", "input": "how do I create a new module", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q101", "input": "how do I declare a constant", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q102", "input": "how do I print hello world", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q103", "input": "how do I defer a payment", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q104", "input": "how do I wrap a birthday present", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q105", "input": "how do I inspect a used car", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q106", "input": "how do I check the oil in my engine", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q107", "input": "why did the bridge crash", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q108", "input": "how do I join the army", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q109", "input": "windows update error 0x80070057", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q110", "input": "what is an error bar on a chart", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q111", "input": "human error in aviation", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q112", "input": "how do I verify my email address", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q113", "input": "how do I skip a song", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q114", "input": "javascript promise error handling", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q115", "input": "close the door please", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "q116", "input": "how do I report a crash to the police", "expect": {"unknown": true}, "split": "heldout"}

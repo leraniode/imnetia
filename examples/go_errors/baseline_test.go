@@ -65,9 +65,10 @@ func calibrateBM25(cases []eval.Case) float64 {
 	return bestT
 }
 
-// TestBaseline compares the engine with BM25 on the shipped cases and, when
-// IMNETIA_DEV_CASES names a JSONL file, on that file too. It logs both
-// summaries; run with -v to see them.
+// TestBaseline compares the engine with BM25 on the shipped cases and on the
+// question sets in testdata (see testdata/README.md). It logs both summaries;
+// run with -v to see them. Only the shipped cases are asserted: the other
+// sets are reported, never tuned on.
 func TestBaseline(t *testing.T) {
 	own, err := eval.LoadJSONL(strings.NewReader(casesJSONL))
 	if err != nil {
@@ -82,19 +83,22 @@ func TestBaseline(t *testing.T) {
 	t.Logf("BM25 threshold, calibrated on own cases: %.3f", threshold)
 
 	sets := map[string][]eval.Case{"own": own}
-	if path := os.Getenv("IMNETIA_DEV_CASES"); path != "" {
+	for name, path := range map[string]string{
+		"dev":  "testdata/dev-claude.jsonl",
+		"test": "testdata/github-titles.jsonl",
+	} {
 		f, err := os.Open(path)
 		if err != nil {
 			t.Fatal(err)
 		}
-		defer f.Close()
-		dev, err := eval.LoadJSONL(f)
+		cs, err := eval.LoadJSONL(f)
+		f.Close()
 		if err != nil {
-			t.Fatal(err)
+			t.Fatalf("%s: %v", path, err)
 		}
-		sets["dev"] = dev
+		sets[name] = cs
 	}
-	for _, name := range []string{"own", "dev"} {
+	for _, name := range []string{"own", "dev", "test"} {
 		cs, ok := sets[name]
 		if !ok {
 			continue

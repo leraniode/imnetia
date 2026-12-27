@@ -1,0 +1,170 @@
+{"name": "gh001", "input": "How to Fix 'No Universe Proof Found' Error Causing Taproot Assets (tapd) to Crash?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh002", "input": "How to resolve the issue of 499 errors?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh003", "input": "How to check for an error when a record is not found?`", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "gh004", "input": "Unable to determine the device handle for ******: Unknown Error how to monitor", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh005", "input": "how to introduce the error handling for the tools ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh006", "input": "Allow customize how HTTP errors are rendered when `websocket.Accept` fails to upgrade", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh007", "input": "How to handle error from realClose in retry policy", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh008", "input": "how to solve the error when i run the command", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh009", "input": "How to check client capabilities and handle unsupported capability errors?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh010", "input": "How to solve: Non-standard token \\\\\\\\\\\\'NaN\\\\\\\\ 'in Insert chunk error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh011", "input": "How to debug an error in \"helm dependency build\" in the argocd-vault-plugin sidecar container?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh012", "input": "How to send error trailers for grpc server streams", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh013", "input": "How to better return connection error information without revealing sensitive information?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh014", "input": "Write the guide how to resolve the validation error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh015", "input": "how to see cloud-init errors in terraform logs?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh016", "input": "Example on how to backoff when an error occurs?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh017", "input": "Failed to start container - add hint how to fix", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh018", "input": "how to overwrite standard logger to always log as error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh019", "input": "how to fix this error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh020", "input": "How to resolve the GenerationConfig type error when using the Gemini model on the Agent node?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh021", "input": "How to avoid gRPC ResourceExhausted error?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh022", "input": "How to debug `Caught error: interface conversion: interface {} is bool, not string`", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh023", "input": "When creating a prompt, an internal error occurred. Could you please advise on how to resolve it?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh024", "input": "Error on run - how to fix?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh025", "input": "How to generate an error response fro HTTP middleware", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh026", "input": "How to return an error without h.Abort() method if the OnConnected method fails?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh027", "input": "x509 certificate error at operator image pull during gpu-operator deployment. How to upload a certificate?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh028", "input": "How to handle errors within middlewares", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh029", "input": "How to get proper error text?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh030", "input": "How to send an order to device? Console always show that 'TLS handshake error'.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh031", "input": "Allow clients to configure how http2 errors are interpreted by making the http2ErrConvTab configurable", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh032", "input": "Cannot set API key and error does not provide any information on how to resolve", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh033", "input": "how to wrap error", "expect": {"match": "go.errors.wrap"}, "split": "heldout"}
+{"name": "gh034", "input": "How to catch parameter validation failure errors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh035", "input": "Show an error with recommendations on how to fix for clashing aliases", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh036", "input": "How to exit on error?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh037", "input": "how to fix: 'error while importing github.com/qtgolang/SunnyNet/SunnyNet: build constraints exclude all Go files in C:\\\\Users\\\\admin2\\\\go\\\\pkg\\\\mod\\\\github.com\\\\qtgolang\\\\!sunny!net@v1.0.3\\\\src\\\\CrossCompiled'", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh038", "input": "ssl verification error ? how to ignore ssl verification", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh039", "input": "How to customize the error response in Pipelines's before handler", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh040", "input": "weave initia start node ERROR [Stopping peer for error ...] and how to check working node", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh041", "input": "how to debug \"error: handle worker: error read frame: unexpected frame type 47\" error message...", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh042", "input": "How can we interpret an error related to NoNewRequiredFields", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh043", "input": "flow-gre.o loading failed with permission error. Any idea how to fix this ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh044", "input": "How to debug the errors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh045", "input": "containerd report error logs about once per hour,get no idea how to deal it", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh046", "input": "How to recognize pictures; qwen-vl will report ERROR: url error, please check url! ;", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh047", "input": "How to reduce temp login failure error logs", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh048", "input": "How to retry errors I get when using a residential proxy?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh049", "input": "How to get error details correctly when using streaming mode", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh050", "input": "How to fix this failed to fix semaphore error? is it related to CONCURRENCY_TASK_LIMIt", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh051", "input": "Fail to bind LLM used by GraphRAG community reports generation: 'entity_name'. How to solve this problem?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh052", "input": "How to solve Cell underflow and load string error and other", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh053", "input": "get_psutil_disk_io_total(), ERROR: ValueError: not sure how to interpret line", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh054", "input": "How to solve this internal error?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh055", "input": "How to resolve error \"top-level directory not found\" when running \"kopia snapshot verify\"", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh056", "input": "How to reconnect on websocket error and keep subscriptions?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh057", "input": "After upgrading go-zero from 1.7.3 to 1.7.4, httpx.Parse throws an error. How can this be fixed?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh058", "input": "How to use squirrel.Not to support \"Nor\", I encountered an unrecognized error here", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh059", "input": "How to handle the `verifyBatchesTrustedAggregator` failed with `out of gas` error?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh060", "input": "How long to beat error 404", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh061", "input": "How to setup reigistry-mirror in Kind for \"failed to pull image\" error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh062", "input": "How to avoid remote clickhouse query error?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh063", "input": "During GPU Evidence, how to surface errors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh064", "input": "How to use with QUIC without running into DATAGRAM frame too large error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh065", "input": "Determine how to deal with error on final callbacks", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh066", "input": "Error when copying large files and how to display the specified directory", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh067", "input": "How to troubleshoot errors in ztunnel", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh068", "input": "How to solve \"ERROR: 'Stream' object has no attribute 'iter_lines'", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh069", "input": "How to check for error code when calling GetTransactionInfo", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh070", "input": "How to see detailed error description for warc validate?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh071", "input": "How to solve this error(panic: interface conversion: tg.MessageClass is *tg.MessageEmpty, not *tg.Message)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh072", "input": "How to understand `func NewMediaPlaylist(winsize uint, capacity uint) (*MediaPlaylist, error)` correctly?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh073", "input": "in mqs, how to handle error when parsing message content?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh074", "input": "Document how to use error_retry_predicates and error_abort_predicates", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh075", "input": "How to know which field is wrong if error?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh076", "input": "Multiple errors / Not understanding how to use this with Traefik", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh077", "input": "How to ignore errors in other packages", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh078", "input": "How to get the exact guacd error code", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh079", "input": "When I got \"invalid argument\" error, how to trace it?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh080", "input": "How to fix etcd cluster misconfigured error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh081", "input": "How to troubleshoot controller errors? Failed deploy model due to InvalidParameter: 1 validation error(s)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh082", "input": "How to Ignore `context.Canceled` Error", "expect": {"match": "go.errors.is"}, "split": "heldout"}
+{"name": "gh083", "input": "Wait for deletion fail if not exist, how to skip the error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh084", "input": "How to disable error message DuplicateDecl on vscode?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh085", "input": "How to pass the error 400 in fieldmask if a unknow field is send?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh086", "input": "How to get meaningful error messages with custom Vocabulary", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh087", "input": "Error \"panic: don't know how to prompt for type *survey.Password\" on deploying Aspire solution from Azure Devops Pipeline", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh088", "input": "Unclear how to handle error \"Provider dependency changes detected\"", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh089", "input": "InvalidVDDKImage Error - how to troubleshoot / fix", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh090", "input": "how to capture the error of api.AssertIsEqual() func ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh091", "input": "How do I get do transcription based on participant diarization?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh092", "input": "How do disable SSH server i.e. undo netbird up --allow-server-ssh on Linux?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh093", "input": "how about adding fields to UI? i do not understand how does this work?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh094", "input": "How do I buy you a beer?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh095", "input": "AI Root Cause Analysis - \"Why is it broken and how do I fix it?\"", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh096", "input": "How do I enable the thesaurus expansion feature and the word frequency file?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh097", "input": "How do I list all required container images for sonobuoy and conformance tests ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh098", "input": "how do I install it on ubuntu 22.04", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh099", "input": "After connecting to the Confluence data source, how do I pull Confluence data?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh100", "input": "how do I send the file to the server", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh101", "input": "how do i fix my non bootable pixel 8", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh102", "input": "How do I place a trailing stop order on Gateio?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh103", "input": "How do I access the database with phpMyAdmin?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh104", "input": "How do I scale the UI", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh105", "input": "How do I create an external tenant app user flow?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh106", "input": "How do I deploy this in a production environment? Are there any relevant documents?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh107", "input": "How do I set up the parameters for f5-tts for OpenAI API?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh108", "input": "How do I run `make dev` on macOS?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh109", "input": "brother I'm curious on how you plan on doing DSA in GO", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh110", "input": "404 error on /docs/how-do-i-write-policies.html", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh111", "input": "How do I access the Prometheus metrics endpoint", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh112", "input": "How do I retrieve all values when nested dictionaries are present?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh113", "input": "How do I put a small banner or placard on the login?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh114", "input": "How do I perform a forced login?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh115", "input": "How do I change ports used in docker?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh116", "input": "How do I use the `--channel` flag? (also, it seems to have a silent fallback on invalid channel names)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh117", "input": "How do I log in to Roundcube? I can't find the password.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh118", "input": "How do I change on which monitor does the greeter start on? (Hyprland)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh119", "input": "How do I install prometheus-podman-exporter for Ubuntu?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh120", "input": "How do I set up TLSConfig for Redis?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh121", "input": "TooManyMatchingSha, what does that mean, and how can I fix it?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh122", "input": "How do I handle options method?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh123", "input": "How do I change the Ragflow logo on the website? And how do I rename Ragflow?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh124", "input": "I have to use Google Chrome version 83, the web page was blank, How can i do???", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh125", "input": "I already have a running Matrix server, how do i use this?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh126", "input": "how do i import v2 of this package in go", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh127", "input": "I can't figure out how to do reasoning", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh128", "input": "How do i increase Max Turns while running the agent", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh129", "input": "- ... How do I set this up?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh130", "input": "how do I remove 172.16.0.0/12  from Blocked IP networks?   WG in that range", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh131", "input": "How to restore ArchRiot taskbar/panel? And how to MODIFY the panel?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh132", "input": "How to verify checksums for reusable workflows", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh133", "input": "how to calculate Exchange at Edge-Node", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh134", "input": "Talos installation documentation should indicate how to handle previous Talos OS versions during installation.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh135", "input": "How to bind port 6060 to ipv6?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh136", "input": "Document how to update Composer to latest release", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh137", "input": "How to restrict tmp dir usage", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh138", "input": "upgrade  MDS,how to keep mds service always  availability", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh139", "input": "How to send InteractiveMessage with an image header?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh140", "input": "How to send InteractiveMessage with NativeFlowMessage buttons?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh141", "input": "How to sort stats by count() value descending in LogsQL?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh142", "input": "Add example on how to use datachannels standalone", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh143", "input": "Explain how to restore the configuration into new machine/Backrest instance", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh144", "input": "Document how ingest storage uses ingester instance ID to calculate its partition ID", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh145", "input": "Spike on how to add google ads", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh146", "input": "How to get updated opeator binaries?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh147", "input": "how to use toolGoogleSearch and toolURLContext?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh148", "input": "How to guarantee FIFO message ordering with Message Grouping in a clustered environment?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh149", "input": "How to open the agentgateway UI after installed the helm with v2.2", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh150", "input": "In the notification message for alert using SQL queries, how to use non-tag alias columns", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh151", "input": "How to cancel or close out of app launcher [SOLVED]", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh152", "input": "How to enable screen blanking/energy saving", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh153", "input": "How to turn OFF autologin?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh154", "input": "How to build for Home Assistant OS", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh155", "input": "How to ensure that generated values are not overwritten?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh156", "input": "in tools.base.agent.go, check how to get the `finalFinishReason`", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh157", "input": "How to connect to Android App Mobile with wich account?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh158", "input": "How to run without docker?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh159", "input": "Can someone explain how to install and use", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh160", "input": "How to handle iframes and new tabs", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh161", "input": "How to handle stale IPv6 (AAAA) records?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh162", "input": "How to use the Grafana Dashboards mentioned in the Repo", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh163", "input": "Stremio Sidekick - How to disable addon?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh164", "input": "How to get stderr and stdout logs together.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh165", "input": "How to uninstall tdl if I install by the command \"curl -sSL https://docs.iyear.me/tdl/install.sh | sudo bash\" on MacOS?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh166", "input": "how to create credential domains", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh167", "input": "Why was DataScript removed? How to run an additional ( init ) script after Cluster provisioning?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh168", "input": "figure out how to have tools for framework and cli be in sync", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh169", "input": "How to collect metrics to external prometheus", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "gh170", "input": "How to set exit node on non-gateway node behind CGNAT", "expect": {"unknown": true}, "split": "heldout"}
