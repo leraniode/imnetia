@@ -3,6 +3,7 @@ package engine
 import (
 	"errors"
 
+	"github.com/leraniode/imnetia/encoding"
 	"github.com/leraniode/imnetia/graph"
 	"github.com/leraniode/imnetia/internal/runtime"
 	"github.com/leraniode/imnetia/knowledge"
@@ -34,15 +35,35 @@ type Engine struct {
 // Pass nil for reg if you only use pre-encoded vectors (Context key "input").
 //
 // The store should be fully loaded before calling Run.
-func New(store *knowledge.KnowledgeStore, reg *registry.Registry) *Engine {
+//
+// Options configure how text queries are encoded; see WithLexicon.
+func New(store *knowledge.KnowledgeStore, reg *registry.Registry, opts ...Option) *Engine {
 	if reg == nil {
 		reg = registry.New() // empty registry — pre-encoded input only
+	}
+	var o options
+	for _, f := range opts {
+		f(&o)
 	}
 	return &Engine{
 		store:    store,
 		reg:      reg,
-		executor: runtime.NewExecutor(store, reg),
+		executor: runtime.NewExecutor(store, reg, o.enc...),
 	}
+}
+
+// Option configures an Engine.
+type Option func(*options)
+
+type options struct {
+	enc []encoding.Option
+}
+
+// WithLexicon turns on negation scopes and question markers when text
+// queries are encoded. Markers reach handlers through
+// Context.Markers. Without it the engine encodes with v1 rules.
+func WithLexicon(l encoding.Lexicon) Option {
+	return func(o *options) { o.enc = append(o.enc, encoding.WithLexicon(l)) }
 }
 
 // Run executes the Flow from its entry node and returns the final Signal.

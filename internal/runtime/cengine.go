@@ -31,9 +31,9 @@ const (
 	queryKey = "query" // raw text — encoded automatically
 )
 
-func newContextEngine(reg *registry.Registry) *contextEngine {
+func newContextEngine(reg *registry.Registry, opts ...encoding.Option) *contextEngine {
 	return &contextEngine{
-		enc: encoding.New(reg),
+		enc: encoding.New(reg, opts...),
 	}
 }
 
@@ -45,7 +45,9 @@ func (ce *contextEngine) Project(ctx types.Context) core.Signal {
 
 	// Priority 2: raw text query (auto-encoded).
 	if query := ctx.String(queryKey); query != "" {
-		vec := ce.enc.Encode(query)
+		r := ce.enc.EncodeText(query)
+		ctx.SetMarkers(r.Markers)
+		vec := r.Vector
 		if len(vec) > 0 {
 			return core.NewSignalFromVector(vec, 1.0)
 		}
