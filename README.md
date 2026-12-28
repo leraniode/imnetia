@@ -143,7 +143,7 @@ Imnetia is early. Today it cannot:
 
 - **Reliably tell when it doesn't know.** It can say "I don't know", but it
   matches words, not meaning. Measured on the example with questions it never
-  saw (`examples/go_errors/testdata`): it refuses 141 of 167 real
+  saw (`examples/go_errors/testdata`): it refuses 142 of 167 real
   out-of-scope GitHub issue titles, and on 116 questions written after
   reading the code it answers 36 of 71 right and refuses 29 of 45. A known
   word used in another sense ("recover from the flu") still gets an answer.
@@ -151,10 +151,11 @@ Imnetia is early. Today it cannot:
   "what" and "why" are stop words, so "how do I not wrap an error" reads as
   "wrap error". `engine.WithLexicon(encoding.EnglishCore())` turns on
   negation scopes (a negated concept becomes its own feature) and question
-  markers that handlers read with `Context.Markers`. On the example it costs
-  one right answer ("the error is not nil") and gains one refusal, so it is
-  off by default. It does not handle negation after the fact ("deleting is
-  not needed") or verbs such as "avoid".
+  markers that handlers read with `Context.Markers`. The example turns it on:
+  measured once, it loses no right answers and refuses one more out-of-scope
+  question. A unit about a negated idea must list it (the nil unit lists
+  `!nil`, for "the error is not nil"). It does not handle negation after the
+  fact ("deleting is not needed") or verbs such as "avoid".
 - **Write sentences.** A response is stored fragments, best first; there is no
   grammar or generation.
 - **Route between flows.** One flow runs per call; routing and calling other

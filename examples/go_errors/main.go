@@ -22,6 +22,7 @@ import (
 	"strings"
 
 	"github.com/leraniode/imnetia/decode"
+	"github.com/leraniode/imnetia/encoding"
 	"github.com/leraniode/imnetia/engine"
 	"github.com/leraniode/imnetia/eval"
 	"github.com/leraniode/imnetia/graph"
@@ -130,7 +131,7 @@ func newSubject() (eval.EngineSubject, error) {
 		return eval.EngineSubject{}, err
 	}
 	return eval.EngineSubject{
-		Engine:              engine.New(store, reg),
+		Engine:              engine.New(store, reg, engine.WithLexicon(encoding.EnglishCore())),
 		Flow:                flow,
 		Domain:              domain,
 		Route:               "main",

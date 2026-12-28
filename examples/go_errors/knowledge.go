@@ -3,6 +3,7 @@ package main
 import (
 	"fmt"
 	"slices"
+	"strings"
 
 	"github.com/leraniode/imnetia/encoding"
 	"github.com/leraniode/imnetia/knowledge"
@@ -46,8 +47,11 @@ var concepts = map[string][]string{
 
 // unit is one piece of knowledge: what it is about and what it says.
 type unit struct {
-	id       string
-	concepts []string // short names, without the "concept." prefix
+	id string
+	// concepts are short names, without the "concept." prefix. A leading
+	// "!" is the concept inside a negation ("not nil"); it only matches when
+	// the engine encodes with a lexicon (engine.WithLexicon).
+	concepts []string
 	text     string
 }
 
@@ -70,7 +74,7 @@ var units = []unit{
 		"Check the error from Close on files you write: a deferred f.Close() can lose the last write's error."},
 	{"go.errors.join", []string{"error", "join"},
 		"Combine several errors with errors.Join(err1, err2); errors.Is and errors.As check each of them."},
-	{"go.errors.nil", []string{"error", "nil", "interface"},
+	{"go.errors.nil", []string{"error", "nil", "!nil", "interface"},
 		"A nil *MyErr stored in an error interface is not nil. Return a literal nil when there is no error."},
 	{"go.errors.ignore", []string{"error", "ignore"},
 		"Do not discard errors with _. Handle them, return them, or log them."},
@@ -101,9 +105,13 @@ func build() (*registry.Registry, *knowledge.KnowledgeStore, error) {
 	for _, u := range units {
 		vec := core.SparseVector{}
 		for _, c := range u.concepts {
-			idx, ok := reg.Resolve("concept." + c)
+			name, negated := strings.CutPrefix(c, "!")
+			idx, ok := reg.Resolve("concept." + name)
 			if !ok {
 				return nil, nil, fmt.Errorf("unit %s: unknown concept %q", u.id, c)
+			}
+			if negated {
+				idx = enc.Negated(idx)
 			}
 			vec[idx] = 1
 		}
