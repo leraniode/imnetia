@@ -4,6 +4,7 @@ import (
 	"errors"
 	"fmt"
 
+	"github.com/leraniode/imnetia/encoding"
 	"github.com/leraniode/imnetia/graph"
 	"github.com/leraniode/imnetia/knowledge"
 	"github.com/leraniode/imnetia/types"
@@ -31,10 +32,11 @@ type Executor struct {
 
 // NewExecutor creates an Executor backed by the given KnowledgeStore and Registry.
 // The Registry is used by the ContextEngine to encode raw text queries.
-func NewExecutor(store *knowledge.KnowledgeStore, reg *registry.Registry) *Executor {
+// Encoder options (encoding.WithLexicon) are passed to the ContextEngine.
+func NewExecutor(store *knowledge.KnowledgeStore, reg *registry.Registry, opts ...encoding.Option) *Executor {
 	return &Executor{
 		ke: newKnowledgeEngine(store),
-		ce: newContextEngine(reg),
+		ce: newContextEngine(reg, opts...),
 	}
 }
 

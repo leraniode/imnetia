@@ -147,3 +147,21 @@ func TestContextFeatureName(t *testing.T) {
 		t.Fatalf("FeatureName of an unregistered index = %q, want ?", got)
 	}
 }
+
+func TestContextMarkers(t *testing.T) {
+	c := types.NewContext(nil, nil)
+	if c.Markers() != nil || c.HasMarker("q.how") {
+		t.Fatal("new context has markers")
+	}
+	in := []string{"q.how", "q.why"}
+	c.SetMarkers(in)
+	in[0] = "changed"
+	if got := c.Markers(); len(got) != 2 || got[0] != "q.how" || got[1] != "q.why" {
+		t.Fatalf("Markers = %v; SetMarkers must copy", got)
+	}
+	got := c.Markers()
+	got[0] = "changed"
+	if !c.HasMarker("q.how") || c.HasMarker("changed") || c.HasMarker("q.what") {
+		t.Fatal("Markers must return a copy; HasMarker must match exactly")
+	}
+}

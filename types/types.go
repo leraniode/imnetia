@@ -180,6 +180,35 @@ func (c Context) FeatureName(idx core.FeatureIndex) string {
 	return name
 }
 
+// markersKey holds the encoder's markers. The dot keeps it
+// apart from keys a caller would choose.
+const markersKey = "imnetia.markers"
+
+// SetMarkers records the markers found in the input. The runtime calls it
+// after encoding; handlers read them with Markers and HasMarker.
+func (c *Context) SetMarkers(markers []string) {
+	c.values[markersKey] = append([]string(nil), markers...)
+}
+
+// Markers returns the markers found in the input ("q.how", "q.why", ...),
+// sorted. Markers are not features: matching never sees them, but handlers
+// may route or gate on them. Nil when the encoder has no lexicon.
+func (c Context) Markers() []string {
+	m, _ := c.values[markersKey].([]string)
+	return append([]string(nil), m...)
+}
+
+// HasMarker reports whether the input carried the marker name.
+func (c Context) HasMarker(name string) bool {
+	m, _ := c.values[markersKey].([]string)
+	for _, v := range m {
+		if v == name {
+			return true
+		}
+	}
+	return false
+}
+
 // Reg returns the underlying Registry.
 // Used for direct Registry access when FeatureName is not sufficient.
 // Returns nil if no Registry was provided.
