@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leraniode/metabox/main/imnetia/png/imnetia-readme-header-3200x800.png" width="800" alt="Leraniode Imnetia">
+  <img src="https://raw.githubusercontent.com/leraniode/metabox/main/imnetia/png/imnetia-readme-header-3200x1280.png" width="1024" alt="Imnetia, by Leraniode">
 </p>
 
 # Imnetia
@@ -8,8 +8,9 @@
 [![license MIT](https://raw.githubusercontent.com/leraniode/metabox/main/badges/license-mit.svg)](./LICENSE)
 [![read the honest limits](https://raw.githubusercontent.com/leraniode/metabox/main/badges/honest-limits.svg)](#honest-limits)
 
-[![CI](https://github.com/leraniode/imnetia/actions/workflows/ci.yml/badge.svg)](https://github.com/leraniode/imnetia/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/leraniode/imnetia.svg)](https://pkg.go.dev/github.com/leraniode/imnetia)
+[![tests](https://raw.githubusercontent.com/leraniode/imnetia/live/tests.svg)](https://github.com/leraniode/imnetia/actions/workflows/ci.yml)
+[![version](https://raw.githubusercontent.com/leraniode/imnetia/live/version.svg)](https://github.com/leraniode/imnetia/releases)
+[![Go reference](https://raw.githubusercontent.com/leraniode/metabox/main/badges/go-reference.svg)](https://pkg.go.dev/github.com/leraniode/imnetia)
 
 > Deterministic, traceable intelligence for small hardware, in Go.
 
