@@ -1,0 +1,246 @@
+{"name": "wt001", "input": "Add CSS Color Level 4 wide-gamut RGB color spaces and XYZ D50", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt002", "input": "Hex color JSON unmarchal support", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt003", "input": "HSV has V value > 1.0", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt004", "input": "Incorrect `hpmean` correction in CIEDE2000 implementation", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt005", "input": "swift-colorful - port of the `go-colorful` library in Swift", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt006", "input": "Documentation of CIE LCh(uv)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt007", "input": "very large json file in the middle of the package.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt008", "input": "YIQ colorspace and YIQ distance", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt009", "input": "\"HCL\" can refer to different things", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt010", "input": "DistanceRGB doesn't use linear RGB", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt011", "input": "would be nice to sponsor you", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt012", "input": "BlendHcl() edge cases slightly off", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt013", "input": "Mix/blend multiple colors using weights", "expect": {"match": "mix/blend"}, "split": "heldout"}
+{"name": "wt014", "input": "Remove dependency on DATA-DOG/go-sqlmock", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt015", "input": "semver releases for Go 1.11 Modules", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt016", "input": "Does SoftPaletteEx also ensure uniquiness of the colors in the palette?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt017", "input": "Calling MakeColor on a color with a zero alpha value causes a panic", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt018", "input": "More colour difference formulas", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt019", "input": "MakeColor panics when alpha is 0", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt020", "input": "color.Color to colorful.Color conversion function", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt021", "input": "Please add a separate license file", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt022", "input": "Hcl seems to be broken", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt023", "input": "Importing using Hex and exporting using RGB255 does not always return the correct values", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt024", "input": "Unexpected colours from BlendFoo()", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt025", "input": "Support colorspaces with alpha?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt026", "input": "missing argument for Errorf(\"%v\")", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt027", "input": "\"main redeclared\" error message", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt028", "input": "Short Hex format fails to parse", "expect": {"match": "tone/from-hex"}, "split": "heldout"}
+{"name": "wt029", "input": "Support xyY color space?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt030", "input": "Duplicates in Wikipedia lead to random colors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt031", "input": "ToHex() does not exist", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt032", "input": "go vet warning \"composite literal uses unkeyed fields\"", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt033", "input": "calling Darker() on a dark color can return a lighter color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt034", "input": "Unexpected results for darken() and lighten()", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt035", "input": "Masking for common colour blindnesses?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt036", "input": "Negative values skip the extended sRGB transfer, and nested relative-color alpha comes out as 1", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt037", "input": "hwb() with whiteness + blackness over 100% gives the wrong gray", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt038", "input": "RgbTo256 never considers the 16 base colours, so 1.5% of RGB values map to a non-nearest entry", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt039", "input": "race condition when calling Theme.Tips concurrently", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt040", "input": "Library makes the program slow", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt041", "input": "Printf does not color the entire string", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt042", "input": "What is the rgb color code for `color.HiCyan`?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt043", "input": "tag-style color rendering fails if lines contain tag like content", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt044", "input": "`ClearCode` doesn't work as intended on Mac OS", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt045", "input": "How to escape color tags", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt046", "input": "How to use it on the command line", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt047", "input": "No color output on Windows 7", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt048", "input": "add hsl to and from methods", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt049", "input": "color.Basic2hex returns empty string on background color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt050", "input": "No color after v1.4.0 upgrade", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt051", "input": "Not all paths return value", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt052", "input": "color don't work when using screen", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt053", "input": "colors don't work on windows with git for windows while using vscode", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt054", "input": "windows Using version v1.3.5 Printing does not display colors properly", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt055", "input": "panic when running on windows with multiple go routines", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt056", "input": "feature request: provide func(RGBColor) C16() Color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt057", "input": "How to use OpBold with RGB colors?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt058", "input": "Not support in IDEA inner terminal on Windows 10", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt059", "input": "More colors with hex colors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt060", "input": "Use terminfo instead of hardcoding a list of terminals", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt061", "input": "There are some extra color code problems in different shells", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt062", "input": "Truecolor being detected but no colour output", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt063", "input": "256-Color and RGB not working", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt064", "input": "How to \"ignore\" html styles", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt065", "input": "Color on Windows in cygwin, powershell, cmd", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt066", "input": "`IsConsole` just checks whether the writer is stdin, stdout or stderr, which is not reliable", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt067", "input": "Rendering is broken in windows cmd and powershell", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt068", "input": "You lost a \"/n\"", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt069", "input": "hi powershell new version 7.x not work", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt070", "input": "Cannot display color in tmux", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt071", "input": "Color not working on Manjaro", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt072", "input": "color.Pintln does not add spaces as fmt.Println does", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt073", "input": "Did not work on ubuntu 19.04", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt074", "input": "color.stdoutIsTerminal() reports 'memory address or nil pointer dereference' ONLY on linux_ppc64le", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt075", "input": "Feature request: .RemoveColor() function", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt076", "input": "Tag a new release?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt077", "input": "Color (wrongly) disabled in VSCode test results output", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt078", "input": "Support hyperlinking escape chars", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt079", "input": "Need a method to avoid the panic when os.Stdout is nil on windows platform.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt080", "input": "Print string ended by symbol new line '\\n'", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt081", "input": "Library not compatible with text/tabwriter", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt082", "input": "CrossedOut not working over SSH", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt083", "input": "Just a hint: how to make `color` pkg works in `go test` command.", "expect": {"match": "render/profile-detection"}, "split": "heldout"}
+{"name": "wt084", "input": "Colorized string doesn't get underlined correctly", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt085", "input": "Docker container console support", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt086", "input": "Add arrows and squares with lines", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt087", "input": "Documentation lies about Println", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt088", "input": "failed to display color when piped to custom pager", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt089", "input": "is it possible to create a custom color?", "expect": {"match": "tone/from-the-vocabulary"}, "split": "heldout"}
+{"name": "wt090", "input": "using underline with a different fg color breaks it", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt091", "input": "In the Windows, press Ctrl+C, the characters in the cmd.exe are displayed in incorrect colors.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt092", "input": "Isn't go get deprecated?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt093", "input": "warn users again wrapping fmt.Sprintf()", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt094", "input": "Package does not build for Go versions between 1.13 and 1.16", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt095", "input": "Allow forcing color output", "expect": {"match": "render/profile-detection"}, "split": "heldout"}
+{"name": "wt096", "input": "yellow color does not take effect in powershell", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt097", "input": "color.Output  has indent error when using tabwriter.Writer", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt098", "input": "printing colorString() does not print color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt099", "input": "`NO_COLOR` and empty string value", "expect": {"match": "render/profile-detection"}, "split": "heldout"}
+{"name": "wt100", "input": "Colors not appearing in output view", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt101", "input": "Colors not working in Powershell env", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt102", "input": "Could not install in Golang 1.18", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt103", "input": "Empty line added when filtering to 'less -R'", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt104", "input": "Broken escape codes on Windows 10 using cmd.exe", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt105", "input": "dont do drugs kids", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt106", "input": "How to clear colored string?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt107", "input": "Panic when used on go 1.17", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt108", "input": "Sometimes colours do not print correctly.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt109", "input": "Background color overflows on terminal scroll", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt110", "input": "Library does not work in GitHub Actions", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt111", "input": "Arbitrary RGB color support", "expect": {"match": "render/fg-bg"}, "split": "heldout"}
+{"name": "wt112", "input": "feature request: Add Color merge functionality", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt113", "input": "Exporting color.SetWriter / UnsetWriter", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt114", "input": "Filtered tables rescan the source from row zero for every cell during Render", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt115", "input": "Blend1D returns nil stops when steps <= len(stops) and Blend1D/Blend2D mutate caller stops slice", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt116", "input": "PaddingChar and MarginChar are not used for top and bottom rows", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt117", "input": "Style.Render expands tabs in multi-line strings despite TabWidth(NoTabConversion)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt118", "input": "RootStyle is applied twice to the root node", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt119", "input": "Compositor draws layers with the same z-index out of order", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt120", "input": "lines are cut off instead of wrapped when only the borders make the table too wide", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt121", "input": "Child with a []string/[]any argument silently drops all following siblings", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt122", "input": "importing lipgloss runs `tmux info` at package init, even when `Writer` is never used", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt123", "input": "HasDarkBackground blocks forever when stdin is not a console (CONIN$ fallback is not cancellable)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt124", "input": "(bug) isDarkColor returns incorrect value for some blues", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt125", "input": "Styled content spanning multiple lines bleeds into borders and padding", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt126", "input": "Bool props above bit 31 are silently dropped on 32-bit platforms (BorderLeft, Inline)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt127", "input": "Style.Width()/Height() panic (\"makeslice: len out of range\") on extreme values instead of clamping", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt128", "input": "Style.Render measures the whole block to apply margins that are zero (applyMargins calls getLines unconditionally)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt129", "input": "Wrong ANSI colors used by `lipgloss.Blend2D()`", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt130", "input": "V2 `Lipgloss.Width` Does not Match Output Width In Some Cases", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt131", "input": "Flexbox/Grid layout engine for terminal UIs (charm-layout)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt132", "input": "Unified theming system across charmbracelet libraries", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt133", "input": "Apparent hang in `HasDarkBackground` when no TTY available", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt134", "input": "is there any test automation support?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt135", "input": "Table height too short when borderHeader is false and there are no headers", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt136", "input": "Bogus escape sequences sent to terminal", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt137", "input": "Allow multi-character corners on borders", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt138", "input": "Latest x/ansi package (0.11.3) breaks compat with v2.0.0-beta.3", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt139", "input": "Padding adds additional whitespace to right side of terminal in style.Render()", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt140", "input": "Breaking change in charmbracelet/x/cellbuf causes build error", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt141", "input": "canvas.Render() not works well with bubbletea v1 in View()", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt142", "input": "style.Render() adds excess whitespaces on every line of the supplied text", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt143", "input": "Table width doesn't count the column borders", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt144", "input": "Dynamic layout not behaving like React-style flex", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt145", "input": "Add option to disable table overflow row", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt146", "input": "Tree Offset logic is broken", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt147", "input": "Consider adjusting the `YOffset` setting to offset terminal rows instead of table cells/rows", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt148", "input": "Unable to keep height consistent.", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt149", "input": "Function description mismatch - table.New", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt150", "input": "BorderStyle without sides specified breaks size getters", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt151", "input": "(v2) styling table not working as expected", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt152", "input": "How to \"cut\" a component from the left side?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt153", "input": "bug(list): list item styles overflow out of container when list item text wraps", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt154", "input": "HasDarkBackground always returns dark inside tmux, because termStatusReport refuses tmux* and screen* TERM", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt155", "input": "ANSI256 conversion ignores matching grayscale palette colors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt156", "input": "RGBColor.Sequence truncation loses one RGB channel step for hex colours", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt157", "input": "Output.ClearLines() panics on negative n (strings: negative Repeat count)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt158", "input": "`termStatusReport` reads OSC response from output writer, which fails when `stdout` isn't bidirectional", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt159", "input": "Update go-colorful to v1.3.0", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt160", "input": "Garbage left in input buffer on urxvt with transparent background color set", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt161", "input": "expand list of terminal emulators that support truecolor", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt162", "input": "BackgroundColor should return err instead of default", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt163", "input": "Add support for GNU Screen", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt164", "input": "Alacritty has support for hyperlinks now", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt165", "input": "Panic - Index out of range", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt166", "input": "Timeouts with Docker TTY", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt167", "input": "Color detection error in WSL in Windows Terminal", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt168", "input": "Allow effectively overriding `isTTY` for mocking console output", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt169", "input": "No color with version > 0.9.0", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt170", "input": "Support/explain how to disable initial TTY read for automated testing", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt171", "input": "Add support for mintty", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt172", "input": "A way to force colored output (CLICOLOR_FORCE?)", "expect": {"match": "render/profile-detection"}, "split": "heldout"}
+{"name": "wt173", "input": "Escape codes printed when using color detection", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt174", "input": "Terminal queries do not work correctly in Windows", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt175", "input": "Color-Scheme Aware Faint/Dim Rendering", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt176", "input": "Reinterpret HasDarkBackground as Relative to ForegroundColor", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt177", "input": "Bold ansi codes not removed in unsupported terminals", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt178", "input": "Colors on default linux tty", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt179", "input": "Better Windows 10 support", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt180", "input": "Name based color detection", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt181", "input": "Unable to query back/foreground color with gnome-terminal/tilix (libvte)", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt182", "input": "Fails to build on Darwin", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt183", "input": "Fails to build on OpenBSD", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt184", "input": "sysSelect returns EINTR on Darwin, which should be retried", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt185", "input": "Recognize NO_COLOR environment variable", "expect": {"match": "render/profile-detection"}, "split": "heldout"}
+{"name": "wt186", "input": "Add constants for ANSI colors", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt187", "input": "How to disable colorization of bd's output ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt188", "input": "How to set bg_color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt189", "input": "How to change the color of badge", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt190", "input": "How to set color for labels?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt191", "input": "How to change background color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt192", "input": "How to detect menubar color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt193", "input": "How to keep Color even when used in cli", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt194", "input": "How should checking for percentages summing to 0 work in dynamic-range-limit-mix() when calc() is used?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt195", "input": "How to support color math involving more than one color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt196", "input": "How to style the expander arrow color in CSS", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt197", "input": "How to colorize a single table cell?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt198", "input": "Set default color to icons/folders the LazyVim way, how to ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt199", "input": "How to define the color of a specified cell in a table", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt200", "input": "How to pring to logs without colorized ANSI escape sequences", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt201", "input": "How to set a custom color for a line or h1 header?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt202", "input": "how to modify MarkLine color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt203", "input": "How to change the color of a background of inputField", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt204", "input": "how can I can use color or style to warn that input is invalid", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt205", "input": "How to add a spot color channel", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt206", "input": "How to customize prompt color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt207", "input": "How to set the background color when drawing font images in PNG format", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt208", "input": "Not intuitive how to display colourized output with less on Fedora", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt209", "input": "Explain how to set both the background and foreground color for elements", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt210", "input": "how to set fill color with  alpha", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt211", "input": "How to color important stuff?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt212", "input": "How to control the strength of the color burn algorithm", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt213", "input": "How to change the default color of fzf input match character output", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt214", "input": "Textarea - How to color some words like textview?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt215", "input": "How to customize color", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt216", "input": "How to modify CSS / Color  using Swagger V2?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt217", "input": "How to change `author` & `paging` color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt218", "input": "how to disable log color ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt219", "input": "Create wiki on how to customize logo & color scheme of console", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt220", "input": "How to enable color when using the function pet-select ZSH function?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt221", "input": "How to change color of the focused list item (title and description)?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt222", "input": "How to choose syntax color theme", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt223", "input": "How to display the cursor position and color of textinput in Linux environment?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt224", "input": "How to change selectItem highlight color in files?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt225", "input": "Feature How to customize fill color of dot?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt226", "input": "How to remove default console color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt227", "input": "How to setting button background color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt228", "input": "How to draw Text with a background color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt229", "input": "How to draw a cell with an RGB color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt230", "input": "How do i convert alpha channel of the image to white color ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt231", "input": "No instructions on how to actually use the custom color scheme.micro", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt232", "input": "how to disable the stdout log color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt233", "input": "How to change window background colour?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt234", "input": "How to fill background color to cell?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt235", "input": "How to get a square's color ?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt236", "input": "How to change SLACK_COLOR on success, cancelled, or failure?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt237", "input": "How to disable color for debug log?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt238", "input": "How to set backgroud color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt239", "input": "how to access r, g, b, a ints from a color", "expect": {"match": "tone/colour-output"}, "split": "heldout"}
+{"name": "wt240", "input": "How to color cell in tablewidget?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt241", "input": "How to set key color of a *ebiten.Image?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt242", "input": "StyleCell for TreeView, how to set text and background color of TreeView item?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt243", "input": "how to remove duplicate color bands in people burndown?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt244", "input": "How to change the color of the error messages?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt245", "input": "how to prevent logging with color?", "expect": {"unknown": true}, "split": "heldout"}
+{"name": "wt246", "input": "How to change Mat pixel color using Trackbar", "expect": {"unknown": true}, "split": "heldout"}
