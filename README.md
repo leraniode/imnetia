@@ -12,19 +12,19 @@
 [![version](https://raw.githubusercontent.com/leraniode/imnetia/live/version.svg)](https://github.com/leraniode/imnetia/releases)
 [![Go reference](https://raw.githubusercontent.com/leraniode/metabox/main/badges/go-reference.svg)](https://pkg.go.dev/github.com/leraniode/imnetia)
 
-> Deterministic, traceable intelligence for small hardware, in Go.
+> Build deterministic, traceable intelligence for small hardware, in Go.
 
-Imnetia builds systems that answer within a bounded domain from authored
-knowledge: sparse concept vectors, prototype matching and explicit flows
-instead of a large model. The same input gives the same answer on every
-machine, and every answer names the knowledge that produced it, so you can
-see why it answered.
+Imnetia is what you build with. What you build is called an **ingence**: a
+small intelligence that answers within a bounded domain, from knowledge you
+write. It works with sparse concept vectors, prototype matching and explicit
+flows instead of a large model. The same input gives the same answer on every
+machine, and every answer names the knowledge that produced it, so you can see
+why it answered.
 
 Built on [Centrix](https://pkg.go.dev/github.com/leraniode/x/centrix), sparse
 signal mathematics.
 
-**Status: experimental, pre-v0.1.0.** There is no tagged release yet, and
-APIs will change.
+**Status: experimental, v0.1.** APIs will change.
 
 ---
 
@@ -38,7 +38,7 @@ go get github.com/leraniode/imnetia
 
 ## Quickstart
 
-The repository includes a small helper that answers questions about error
+The repository includes a small ingence that answers questions about error
 handling in Go. Clone it and run its test cases:
 
 ```sh
@@ -117,7 +117,7 @@ brevity; check them in real code.
    (cosine × weight). The best match and the surface text of every prototype
    above a threshold make the response. Low confidence or no match is
    reported, so the caller can answer "I don't know".
-4. **Evaluate.** [`eval`](./eval) scores a system against cases: each expects a
+4. **Evaluate.** [`eval`](./eval) scores an ingence against cases: each expects a
    match, fragments, a route, or "I don't know". The same scorer is meant for
    verification, learning and CI.
 
@@ -140,7 +140,7 @@ examples/    go_errors, the runnable example
 
 ## Honest limits
 
-Imnetia is early. Today it cannot:
+Imnetia is early. Today an ingence built with it cannot:
 
 - **Reliably tell when it doesn't know.** It can say "I don't know", but it
   matches words, not meaning. Measured on the example with questions it never
